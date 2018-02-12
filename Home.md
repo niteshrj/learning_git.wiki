@@ -2,3 +2,5 @@
 #### what are we building ?
 #### coding practices 
 #### basic assumptions
+
+
